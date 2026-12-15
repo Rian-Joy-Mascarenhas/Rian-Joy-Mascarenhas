@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="318" viewBox="0 0 1280 318" role="img" aria-labelledby="title">
+  <title id="title">Python, C++, PHP, HTML5, CSS3, JavaScript, Flask, MongoDB, MySQL, scikit-learn, Git, GitHub, VS Code, Postman</title>
+  <style>
+    .tile { animation: assemble 12s ease-in-out infinite; animation-delay: var(--delay); transform-box: fill-box; transform-origin: center; }
+    @keyframes assemble {
+      0%, 7% { opacity: .18; transform: scale(.65); }
+      24%, 78% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: .18; transform: scale(.65); }
+    }
+    @media (prefers-reduced-motion: reduce) { .tile { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect x="1" y="1" width="1278" height="316" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <g class="tile" style="--delay:0.00s">
+  <rect x="24" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="38" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="42" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">Py</text>
+  <text x="42" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">Python</text>
+  </g>
+  <g class="tile" style="--delay:0.12s">
+  <rect x="200" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="214" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="218" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">C++</text>
+  <text x="218" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">C++</text>
+  </g>
+  <g class="tile" style="--delay:0.24s">
+  <rect x="376" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="390" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="394" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">php</text>
+  <text x="394" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">PHP</text>
+  </g>
+  <g class="tile" style="--delay:0.36s">
+  <rect x="552" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="566" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="570" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">&lt;></text>
+  <text x="570" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">HTML5</text>
+  </g>
+  <g class="tile" style="--delay:0.48s">
+  <rect x="728" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="742" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="746" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">#</text>
+  <text x="746" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">CSS3</text>
+  </g>
+  <g class="tile" style="--delay:0.60s">
+  <rect x="904" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="918" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="922" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">JS</text>
+  <text x="922" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">JavaScript</text>
+  </g>
+  <g class="tile" style="--delay:0.72s">
+  <rect x="1080" y="24" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="1094" y="38" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="1098" y="91" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">Fl</text>
+  <text x="1098" y="127" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">Flask</text>
+  </g>
+  <g class="tile" style="--delay:0.84s">
+  <rect x="24" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="38" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="42" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">M</text>
+  <text x="42" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">MongoDB</text>
+  </g>
+  <g class="tile" style="--delay:0.96s">
+  <rect x="200" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="214" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="218" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">SQL</text>
+  <text x="218" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">MySQL</text>
+  </g>
+  <g class="tile" style="--delay:1.08s">
+  <rect x="376" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="390" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="394" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">sk</text>
+  <text x="394" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">scikit-learn</text>
+  </g>
+  <g class="tile" style="--delay:1.20s">
+  <rect x="552" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="566" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="570" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">git</text>
+  <text x="570" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">Git</text>
+  </g>
+  <g class="tile" style="--delay:1.32s">
+  <rect x="728" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="742" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="746" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">GH</text>
+  <text x="746" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">GitHub</text>
+  </g>
+  <g class="tile" style="--delay:1.44s">
+  <rect x="904" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="918" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="922" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">&lt;/></text>
+  <text x="922" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">VS Code</text>
+  </g>
+  <g class="tile" style="--delay:1.56s">
+  <rect x="1080" y="168" width="160" height="126" rx="4" fill="#161b22" stroke="#30363d"/>
+  <rect x="1094" y="182" width="8" height="8" rx="2" fill="#39d353"/>
+  <text x="1098" y="235" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" fill="#39d353">API</text>
+  <text x="1098" y="271" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#f0f6fc">Postman</text>
+  </g>
+</svg>
