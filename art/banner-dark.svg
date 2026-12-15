@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Rian Joy Mascarenhas — Full-Stack Web Engineering and Applied Machine Learning">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16211a" />
+      <stop offset="55%" stop-color="#202f25" />
+      <stop offset="100%" stop-color="#283b2f" />
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="85%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#bc492b" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#202f25" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#dce7cd" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg-dark)" />
+  <rect width="1280" height="340" rx="18" fill="url(#grid-dark)" />
+  <rect width="1280" height="340" rx="18" fill="url(#glow-dark)" />
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="16.5" fill="none" stroke="#344c3d" stroke-width="2" />
+
+  <!-- Decorative editorial frame -->
+  <circle cx="1115" cy="170" r="108" fill="#18241d" stroke="#344c3d" stroke-width="1.5" />
+  <circle cx="1115" cy="170" r="82" fill="none" stroke="#dce7cd" stroke-opacity="0.14" stroke-dasharray="6 6" stroke-width="1.5" />
+  <text x="1115" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="36" font-weight="700" fill="#dce7cd">&lt;/&gt;</text>
+  <text x="1115" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2" fill="#bc492b">PORTFOLIO</text>
+
+  <!-- Left content -->
+  <circle cx="76" cy="74" r="6" fill="#bc492b" />
+  <text x="94" y="79" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2" fill="#dce7cd">MCA CANDIDATE · MIT MANIPAL · INDIA</text>
+
+  <text x="70" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1" fill="#f8f6ee">Rian Joy Mascarenhas</text>
+
+  <text x="72" y="198" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#d4ded0">Full-Stack Web Engineering · Applied Machine Learning</text>
+
+  <!-- Tech pills -->
+  <rect x="70" y="242" width="186" height="40" rx="20" fill="#26382c" stroke="#3d5846" stroke-width="1.2" />
+  <text x="163" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" fill="#f8f6ee">Python &amp; Flask</text>
+
+  <rect x="270" y="242" width="232" height="40" rx="20" fill="#26382c" stroke="#3d5846" stroke-width="1.2" />
+  <text x="386" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" fill="#f8f6ee">scikit-learn · Streamlit</text>
+
+  <rect x="516" y="242" width="206" height="40" rx="20" fill="#26382c" stroke="#3d5846" stroke-width="1.2" />
+  <text x="619" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" fill="#f8f6ee">PHP · MariaDB · C++</text>
+</svg>
